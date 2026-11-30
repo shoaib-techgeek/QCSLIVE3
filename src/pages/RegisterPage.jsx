@@ -78,7 +78,7 @@ export default function RegisterPage() {
 
   return (
     <AuthShell>
-      <h1>Create your account</h1>
+      <h1>Register your account</h1>
       <form onSubmit={onSubmit} noValidate>
         <ErrorMessage>{formError}</ErrorMessage>
 
